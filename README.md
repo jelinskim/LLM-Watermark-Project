@@ -6,7 +6,7 @@ This project builds a paired corpus of **watermarked** and **unwatermarked** gen
 
 > Course project - CIS-482 - Group 11 - 2026
 
-Full documentation can be found here: [Documentation](docs/Documentation.md) 
+Full documentation can be found here: [Documentation](docs/documentation.md) 
 
 The results of our completed experiment are within the LLM-Watermark-Project/docs/sample_outputs section of this repo, where all working and complete files live from our run. Otherwise, this repo is set up for a fresh run with the data/ and results/ folders simply acting as structure placeholders.
 
@@ -215,7 +215,7 @@ These are saved under `results/baseline/`, `results/attacks/`, and `results/swee
 7. Verify that each notebook writes its expected JSON outputs to `data/` and figures to `results/` before moving on.
 8. Open the results sub-directory for analysis.
 
-For full setup and execution instructions, read the [Documentation](docs/Documentation.md) 
+For full setup and execution instructions, read the [Documentation](docs/documentation.md) 
 
 ---
 
@@ -251,7 +251,7 @@ This order matters because later notebooks depend on files created by earlier no
 
 Detailed setup and execution instructions are provided in:
 
-- [Documentation](docs/Documentation.md) 
+- [Documentation](docs/documentation.md) 
 
 That document includes:
 - full Colab setup
