@@ -1,0 +1,52 @@
+[
+  {
+    "name": "g10_d20",
+    "gamma": 0.1,
+    "delta": 2.0,
+    "baseline_tpr": 0.97,
+    "attacked_tpr": 0.21,
+    "mean_z": 8.232189418703282,
+    "mean_ppl": 9.778026424646377,
+    "n_scored": 100
+  },
+  {
+    "name": "g25_d10",
+    "gamma": 0.25,
+    "delta": 1.0,
+    "baseline_tpr": 0.5,
+    "attacked_tpr": 0.06,
+    "mean_z": 3.7799343113624517,
+    "mean_ppl": 8.888657696247101,
+    "n_scored": 100
+  },
+  {
+    "name": "g25_d20",
+    "gamma": 0.25,
+    "delta": 2.0,
+    "baseline_tpr": 0.99,
+    "attacked_tpr": 0.32,
+    "mean_z": 9.432067073659884,
+    "mean_ppl": 12.250540561676026,
+    "n_scored": 100
+  },
+  {
+    "name": "g25_d30",
+    "gamma": 0.25,
+    "delta": 3.0,
+    "baseline_tpr": 1.0,
+    "attacked_tpr": 0.46,
+    "mean_z": 14.725200711671313,
+    "mean_ppl": 17.63867877483368,
+    "n_scored": 100
+  },
+  {
+    "name": "g50_d20",
+    "gamma": 0.5,
+    "delta": 2.0,
+    "baseline_tpr": 0.97,
+    "attacked_tpr": 0.26,
+    "mean_z": 7.826357185158961,
+    "mean_ppl": 11.113470416069031,
+    "n_scored": 100
+  }
+]

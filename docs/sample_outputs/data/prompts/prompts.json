@@ -1,0 +1,3011 @@
+{
+  "metadata": {
+    "total_prompts": 500,
+    "source": "C4 (allenai/c4, en split)",
+    "selection_method": "First sentence extraction, filtered 10-50 words",
+    "created_by": "Person 2",
+    "date_created": "2026-02-XX"
+  },
+  "prompts": [
+    {
+      "id": "prompt_0000",
+      "text": "Check out these two awesome ladies!!\nThey competed all weekend at the Heart of America CrossFit Competition.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0001",
+      "text": "The French Word to Word\u00ae Bilingual Dictionary is authorized to use as bilingual word to word dictionaries/glossaries for English Learners as Common Core testing accommodations during the PARCC assessments.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0002",
+      "text": "Ether Capital is a Multi-cryptocurrency Private Portfolio launched the 3rd May of 2016 by Bochsler Finance (BF) with a full two-year track record.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0003",
+      "text": "In 2004, the High-Flyers Awards was launched to recognise Hong Kong\u2019s business heroes.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0004",
+      "text": "It Takes Teams to Tango (TM) is a totally unique and innovative facilitation tool for developing COMMUNICATION and COLLABORATION in organisations.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0005",
+      "text": ", we all picks the best choices together with best image resolution exclusively for you, and this photographs is usually one among photos collections in your best graphics gallery in relation to Mechanic Resume.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0006",
+      "text": "An example method involves providing, with a network management module of a network management system, current reroute statistics in a data structure based on the rerouting of the data from a logical circuit that has failed to a logical failover circuit in the network.",
+      "source": "c4",
+      "word_count": 44
+    },
+    {
+      "id": "prompt_0007",
+      "text": "Jomsom Muktinath Trek is an exciting trek in the Annapurna and Mustang regions of Nepal.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0008",
+      "text": "Embrace world class facilities at East Bourne Resort & Spa Shimla.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0009",
+      "text": "Dinners for Six is an awesome opportunity to connect with others at Lighthouse!\nSign up as a family, couple, or single.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0010",
+      "text": "Everybody like to bowl right!!! See the attached flyer and come support our new projects in the Village of Lewiston and at The Arc Eric County Green Acres School were Mason and Matthew go to school.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0011",
+      "text": "Comments: Priced below KBB Fair Purchase Price! SHULTS CERTIFIED - LIFETIME ENGINE WARRANTY!, FRESH TRADE, SUPER LOW MILES, BLUEOOTH, AWD.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0012",
+      "text": "Principal Neheli earned a Bachelor of Arts Degree with a major in Sociology at McMaster University, Hamilton Canada.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0013",
+      "text": "The change made by the DPC to NORMAM05/DPC Annex 4-A regarding the regulations for the transfer of personnel offshore is a significant step in moving towards creating an offshore environment that is safe for all workers to get to and from work.",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0014",
+      "text": "A small selection of photos from games at Tech Brigade.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0015",
+      "text": "If you\u2019re like me, Math is something, unless you do it daily for work, that you possessed only long enough to pass the test.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0016",
+      "text": "A former supporter of President Muhammadu Buhari, Isa Mohammed Munlaila, on Thursday began trekking to Abuja from Lagos in protest at what he called the failure of the ruling party, All Progressives Congress to provide jobs for Nigerian youths.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0017",
+      "text": "Thanks to @Citi Foundation #ProgressMakers, Lesbia makes her career dream a reality!\nWhen Lesbia was very young, her parents made a difficult decision.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0018",
+      "text": "This makes an excellent wedding Gift!\n1 Oblong Casserole dish measuring 14 1/2\" from handle to handle, width 8 1/4\", depth 2\".",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0019",
+      "text": "We\u2019ve all heard the beeping sound large trucks make when backing up.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0020",
+      "text": "As her favourite colour is purple I knew I had to use that colour.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0021",
+      "text": "GAME of Thrones is all about eminent homes during crusade \u2013 however a white walkers competence really good be about to sleet disharmony down on a Seven Kingdoms like they\u2019ve by no means seen progressing than.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0022",
+      "text": "Sugar And Our Kids: Are We Doing Enough?\nWhen my son eats a major sugar bomb, like a piece of cake at a birthday party, I can see his mood change.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0023",
+      "text": "Newly fully remodeled farm house themed home has charm and character, in one of Concord's best locations.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0024",
+      "text": "Below you'll find some great videos that will encourage you, train you and build you up in hearing from GOD and being able to let HIM fulfill HIS plan in your life.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0025",
+      "text": "The Linux kernel now includes everything that is needed to use 3D acceleration with all GeForce graphics chips.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0026",
+      "text": "With the emergence of smartwatches, consumers can answer calls, send text messages and get directions, as well as plenty of other tasks without even reaching for their smartphone.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0027",
+      "text": "With internet acquiring the opportunity to achieve corners all over the world a typical brick-and-mortar shop simply does not, it\u2019s not question that internet sales are out performing traditional high-street spending.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0028",
+      "text": "In case you don't check NPR on a regular basis, they posted an interview + live performance from The Weepies on World Cafe.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0029",
+      "text": "HOUGHTON \u2014 Whether you\u2019re a survivor, family member, caregiver or neighbor, events like the Day of Hope are important, said cancer survivor Mary Zanoni.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0030",
+      "text": "Is downloading from torrent sites illegal in the USA? What happens if in case we downloaded one?\nThese meta-data files are not stored on the torrent trackers server, but are distributed among a number of.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0031",
+      "text": "An inventory advertisement allows a continuous intake of applications, over as long a period as desired.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0032",
+      "text": "Many favour Marangu route because it is the cheapest route to the mountain due to few numbers of days during climbing.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0033",
+      "text": "SEF Canada is working with artisanal miners in Ecuador to eliminate mercury in gold processing while developing local economies.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0034",
+      "text": "Clawson and Staubes provides representation to both plaintiffs and defendants in claims involving daycare abuse and neglect.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0035",
+      "text": "Farmington, CT, August 30, 2016 -- Many Americans realize they need long-term care insurance, but balk at the premiums.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0036",
+      "text": "Who doesn\u2019t love a gentle, laid back family dog? They\u2019re easy to train, well mannered, and love being part of a family.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0037",
+      "text": "If you enjoy hiking and spending days out in nature, then Washington is one of the best places on the planet to be.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0038",
+      "text": "Diana Henry's Chocolate & Extra Virgin Olive Oil Cake Recipe.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0039",
+      "text": "Trump\u2019s executive order on religious freedom allows HHS Secretary Tom Price to cut access to affordable contraceptive services from their health insurance plans.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0040",
+      "text": "(Remember) when the angels said: \"O Mary, God gives you good news of a word from Him (God), whose name is the Messiah Jesus, son of Mary, revered in this world and the Hereafter, and one of those brought near (to God).",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0041",
+      "text": "Subspace Reviews: Original Spider-Man and The Incredible Hulk giveaway!\nOriginal Spider-Man and The Incredible Hulk giveaway!\nLike superheroes? You're in luck, as we have a copy of Original Spider-Man Complete Collection and a copy of The Incredible Hulk Complete Collection to give away! Two lucky winners will win one each.",
+      "source": "c4",
+      "word_count": 50
+    },
+    {
+      "id": "prompt_0042",
+      "text": "Hi my name is Dan Shipper I\u2019m a sophomore at the University of Pennsylvania and over the past 7 months I\u2019ve been covered in TechCrunch (here), Mashable (here), TheNextWeb (here) and others for projects I\u2019ve built both as a solo developer and with a team of my friends.",
+      "source": "c4",
+      "word_count": 48
+    },
+    {
+      "id": "prompt_0043",
+      "text": "It is the largest tourist attraction in the region, with over 70 buildings, and more than 110,000 museum pieces.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0044",
+      "text": "Donate to Stanmore Public School's Building Fund before June 30 and claim a deduction when submitting your tax return for this financial year.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0045",
+      "text": "According to Variety, one of the movies about the 1973 tennis match between Billie Jean King and Bobby Riggs is recasting one of its leads.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0046",
+      "text": "Gimme S'more - A School Superintendent's thoughts on education, community, parenting, and more.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0047",
+      "text": "We warmly welcome you to the Department of Languages and Translation (DLT).",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0048",
+      "text": "At Cosmetic Dentists of Houston, our dental crowns and onlays are metal-free and fabricated from durable and highest quality US-made materials.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0049",
+      "text": "4 Bedroom Luxury Villa on the Montg\u00f3, with sea and mountain views.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0050",
+      "text": "Northwest Alaska Back Country Outfitters offers discerning Fly fisherman the opportunity to tackle the worlds best fishing for Dolly Varden!\nNorthwest of Kotzebue, Alaska, are numerous drainages entering the Chukchi Sea.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0051",
+      "text": "These houses available for you right here and no one else in be able to provide you with them that have been confidently built by the best Home Builders in Wichita.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0052",
+      "text": "As the co-founder of Lonely Planet, Tony Wheeler has inspired generations of intrepid travellers to explore the four corners of the planet.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0053",
+      "text": "A blind man in his 60s is searching for the young man who pulled him back from an approaching train and saved his life last Thursday, Nov.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0054",
+      "text": "Delete or alter any copyright, trademark or other proprietary rights notices from copies of materials from this site.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0055",
+      "text": "Eastern Lightning (\u4e1c\u65b9\u95ea\u7535) or the Church of Almighty God is a Chinese cult based on Christianity who believe that Jesus Christ has been reincarnated as Yang Xiangbing (1973\u2013), a Chinese woman.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0056",
+      "text": "Nitrosamine free! Keep baby's teeth and gums clean and healthy.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0057",
+      "text": "With Exchange Server 2013, there are certain scenarios wherein we might face issues to access Outlook Web Apps and Exchange Admin Center.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0058",
+      "text": "Classics never go out of style, and neither will DE custom flash drives.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0059",
+      "text": "Are you thinking about using online assignment help platforms? If you answered yes, then you are definitely not alone.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0060",
+      "text": "Dig and Rig Equipment Dedicated to the HDD industry and those within it.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0061",
+      "text": "At MaxDumpster, we strive to bring you the best service at the best price available.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0062",
+      "text": "NCSA has Family Courtworkers across Alberta that can help you with your situation.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0063",
+      "text": "Expressing grief over the tragic incident at Kuligad Dhrabhshala in which two persons died, Minister of State for Transport, Sunil Kumar Sharma today visited the spot to take stock of the road condition.",
+      "source": "c4",
+      "word_count": 33
+    },
+    {
+      "id": "prompt_0064",
+      "text": "HeyWhatEver is an ALL Positives INFORMATION Network SUPERPORTAL that PROMOTES Websites.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0065",
+      "text": "Each month, employee family members are selected as e3 Champions.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0066",
+      "text": "It seems that there\u2019s only one thing on people\u2019s minds at Milan Fashion Week and it\u2019s the Fendi Autumn Winter Collection.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0067",
+      "text": "Last night I did something that you guys have been telling me to do for a LOOONG time.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0068",
+      "text": "8i announced today it has launched a web player, the 8i Portal, for its volumetric 3D video of people in virtual reality.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0069",
+      "text": "Pre-Owned, AWD Titanium 4dr Crossover, Ebony interior, Gas, 20(city)/27(highwa\u00ady) mpg, Auto 6 speed, I4, 2.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0070",
+      "text": "You are buying one beautiful piece of Manzanita driftwood averaging 7 to 10 inches long by 2 \" to 3\" wide (as seen in the picture) with a full Anubias coffeefolia grown on it.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0071",
+      "text": "Emergency situations at petrol filling stations are not so uncommon.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0072",
+      "text": "Explore the High Country & Follow the Shotover to pristine Lochnagar.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0073",
+      "text": "No Breakthrough In Tirupati Theft Case | Sri Govinda Raja Swamy Temple News No Breakthrough In Tirupati Theft Case: It is already three days but the AP cops had no updates on the theft case of three crowns in Sri Govinda Raja Swamy temple located in Tirupati.",
+      "source": "c4",
+      "word_count": 47
+    },
+    {
+      "id": "prompt_0074",
+      "text": "If you are looking for one of the best high end luxury apartment rentals in all of London I highly recommend checking out the Cheval Residence\u2019s Thorney Court Apartments.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0075",
+      "text": "Is an election recount a good idea?\nThe Green Party\u2019s Jill Stein is pushing for election recounts in three battleground states.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0076",
+      "text": "To determine your torso length, measure the distance between the C7 vertebrae and the top of the hip bone.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0077",
+      "text": "I'm sure I'll have more to add to this soon since I am currently helping a girlfriend to find an EDC.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0078",
+      "text": "Want to make whole wheat bread yourself? Just follow my step by step instructions to get a fresh loaf of homemade whole wheat bread from your own oven!\n4 Tbs.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0079",
+      "text": "Caliopefertilizer, Chemicals - Industrial/Commercial, listed under \"Chemicals - Industrial/Commercial\" category, is located at 10 Industrial Ave Gulgong NSW, 2852, Australia and can be reached by 0263742640 phone number.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0080",
+      "text": "In fact, there are currently over a million international students studying in the United States.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0081",
+      "text": "Each year, there are more than 100,000 cases of pet poisoning in the U.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0082",
+      "text": "+ * Make things happen when buttons are pressed and forms submitted.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0083",
+      "text": "ceiling fan diagram wire ceiling fan no switch diagram ceiling fan wiring diagram uk ceiling fan connection diagram capacitors.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0084",
+      "text": "Custom Ribbon | Ribbon And Bows Oh My!\nWelcome to the world of custom ribbon.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0085",
+      "text": "This dog brooch pin is made with polymer clay, painted, and sealed with varnish for protection.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0086",
+      "text": "Athlone Community Radio will be broadcasting live for 4 hours from Golden Island Shopping Centre in Athlone, the heart of Ireland, to Celebrate World Radio Day 2019.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0087",
+      "text": "Have you already bought kitchen and bathroom splashbacks? If so, you can still take advantage of our versatile and responsive splashbacks installation service in Pimlico, SW1 area and make use of our insights to design the best options for your property.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0088",
+      "text": "\u2190 Mechanics of Creation 3: Super-Sizer Poses Post!\nThat\u2019s drawn by Jack Kirby, by the way.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0089",
+      "text": "In 1997 Ronald Phillips published their first annual catalogue attracting buyers from outside London as well as overseas.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0090",
+      "text": "Leading 2017 Isle of Man TT newcomer Adam McLean will be at this year\u2019s Armoy Road Races.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0091",
+      "text": "WASHINGTON (August 2, 2011) \u2014 President Barack Obama on Tuesday nominated Miranda Mai Du to serve on the U.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0092",
+      "text": "Top Knobs Aspen Twig 6 Inch CC Cabinet Pull - Light Bronze.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0093",
+      "text": "Larry checks in with KPCC reporter Sharon McNary, who\u2019s been hitting up several polling stations in Orange County and Los Angeles County, as well as Registrar of Voters for O.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0094",
+      "text": "SYC vice president Galen Green has previously served as co-chair of the First Year Council and SYC outreach committees.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0095",
+      "text": "My practice is built on my respect for human resiliency: a belief in our ability to move forward from great difficulty and deep hurts as well as break patterns that are no longer serving us.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0096",
+      "text": "Reflective Energy Solutions is an independent energy consulting firm that helps commercial and industrial organizations spend less money on energy.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0097",
+      "text": "The trial will be run by biotech company Bioquark, which is primarily focused on developing \"combinatorial biologics\" that get to the heart of disease reversal rather than just treating the symptoms.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0098",
+      "text": "Join us for crafts, egg hunt, music, candy, Bible Story, a snack and the Easter Bunny!\nCelebrate the resurrection of Jesus with us at BOHBC!\nWomen of Joy, Pigeon Forge TN.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0099",
+      "text": "Rope Access is a much more cost effective technique than some traditional methods.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0100",
+      "text": "A probation violation can occur in a number of different ways.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0101",
+      "text": "Class A Burn Prop - Stove Simulator With Overhead Burn Hood - Fire Facilities, Inc.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0102",
+      "text": "At PACT, we provide valuable assessment information specifically designed to describe how your child uses communication, motor, and sensory abilities for a variety of functional, academic and social purposes.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0103",
+      "text": "Chances are if you\u2019ve been affected by cybercrime in the past year, you\u2019ve been the victim of a banking trojan.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0104",
+      "text": "FH PRO Omega 3 contains the fats you need to support optimal reproductive health and fertility.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0105",
+      "text": "MY WORK/JOB CONSISTS OF: As Administrator, I run the day-to-day operations of the Bossier Parish Police Jury.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0106",
+      "text": "PCL Alverno November 2017 Test Bulletin - Important UHC information!\nEffective today, UnitedHealthcare will require any physician who orders molecular or genetic testing to aquire a prior authorization before submitting the order to the performing laboratory.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0107",
+      "text": "J Brand can do no wrong! They always have such beautiful pieces that belong in every women closet.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0108",
+      "text": "Check out the Italian Pasta Salad calories and how many carbs in Italian Pasta Salad.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0109",
+      "text": "When people ask me what my favorite horror film is, I guess they would expect me to say \u201cHalloween\u201d or \u201cThe Exorcist.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0110",
+      "text": "Our Learn Forward approach asks and invites children to master much more than just content.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0111",
+      "text": "This class includes 10 hours of instruction: three weeknight classroom sessions, followed by an an afternoon outdoor workshop.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0112",
+      "text": "WBS: why is it important & why it is not important?\nCan somebody post their view or opinion based on practice, why is it that WBS is not important or why is it that WBS is important in managing project?\nI appreciate all ur input.",
+      "source": "c4",
+      "word_count": 45
+    },
+    {
+      "id": "prompt_0113",
+      "text": "Was there recriticality at Fukushima Dai-ichi Nuclear Plant?\nCriticality is a state in which nuclear fission reaction is occurring continuously in nuclear fuel.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0114",
+      "text": "NACD was established over 70 years ago in 1946 by a group of forward-thinking conservation district officials from across the country.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0115",
+      "text": "Searching homes for sale in Charlotte County, FL has never been more convenient.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0116",
+      "text": "With Mount Rainier only 25 miles to the southeast, Pierce County Airport-Thun Field (PLU) offers spectacular scenery from both the ground and the air.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0117",
+      "text": "Have you hired Star Drywall Ltd? Write a review and earn our First to Review badge.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0118",
+      "text": "I received the brass that you sent me, and all looks well.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0119",
+      "text": "For the man of Truth, seeking experience of the supreme state, the heroic action needed, is to draw in, the outward darting mind, and fix it firmly in the Heart.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0120",
+      "text": "In 1992 Jacki was the first on the national market with her Blessed Herbal Candles, thus creating the spiritual candle industry.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0121",
+      "text": "A new, segmented, negative-strand RNA virus with morphological and sequence similarities to other viruses in the genus Emaravirus was discovered in raspberry plants exhibiting symptoms of leaf blotch disorder, a disease previously attributed to the eriophyid raspberry leaf and bud mite (Phyllocoptes gracilis).",
+      "source": "c4",
+      "word_count": 43
+    },
+    {
+      "id": "prompt_0122",
+      "text": "The full fixture list for the next few days in the Allied Counties Youth League has been posted and there are a couple of decent local ties to look out for.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0123",
+      "text": "Simple collegiate-style lettering is printed on a 3/4 sleeve shirt.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0124",
+      "text": "We are dedicated to ensuring you are delighted with your jewelry purchase.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0125",
+      "text": "Attorneys at Hyatt McIntire and Associates* specialize in estate planning, trust and probate law.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0126",
+      "text": "Last week, Madonna\u2019s MDNA tour played three dates in Italy.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0127",
+      "text": "Whether your dental needs are a complete exam and cleaning, a full-mouth restoration, or anything in between, we promise to provide you with exceptional care as we enhance the natural beauty of your smile.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0128",
+      "text": "Get a Bigger Bed - But PAY LESS - Spring Offers Now On in Store!\nWe Stock Harrison! Follow the Sheep for a Great Nights Sleep!\nWe understand that no two people are the same.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0129",
+      "text": "Poor girl mist be so confused , going into a new home then the puppies coming.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0130",
+      "text": "In the afternoon I attended the memorial service for a man with whom my husband and I used to sing.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0131",
+      "text": "The Almond Tree books\u2019 foreign and movie rights continues to grow with the addition of Chinese Complex Characters\u2019 Rights (Taiwan) sold to Faces/Cite Publishing.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0132",
+      "text": "3CX has a Wallboard showing data from one or several queues.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0133",
+      "text": "Don't worry: The Italians designed the thing to look great at any of its five ride heights.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0134",
+      "text": "Everyone seems to want a brighter smile, and teeth whitening is a great option for boosting your confidence.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0135",
+      "text": "Residential buildings account for a significant amount of the national energy consumption of all OECD countries and consequently the EU and the Netherlands.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0136",
+      "text": "You will then be contacted by a Customer Service representative to make payment arrangements.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0137",
+      "text": "In 1980, Deng Xiaoping started China\u2019s first special-economic zone in a coastal village that was nothing to look at.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0138",
+      "text": "Venture and Innovation Awards (VIAs) support transformational and innovative research projects by providing financial support and bringing funding into the field of cystic fibrosis (CF) from external sources.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0139",
+      "text": "You see them every day, but chances are you only notice them when they\u2019re dirty.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0140",
+      "text": "The thrill is gone, or at least that is how you feel.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0141",
+      "text": "The latest copy of the student magazine Critic caused a stir this week after its controversial \u201cThe Menstruation\u201d issue.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0142",
+      "text": "There has been a two vehicle crash on the A158 by Hatton, in between Wragby and Horncastle.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0143",
+      "text": "Whether it's because I've experienced a natural disaster or because I spent some of my formative years in the Boy Scouts I'm not sure, but events half a world away this week have re-enforced the notion that it's good to \"be prepared\".",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0144",
+      "text": "A version of this article appeared in the print edition of The Daily Star on July 12, 2018, on page 16.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0145",
+      "text": "Meaningful, reliable and valid mRNA expression analyses by real-time quantitative PCR (RT-qPCR) can only be achieved, if suitable reference genes are chosen for normalization and if appropriate RT-qPCR quality standards are met.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0146",
+      "text": "Mercedes has lifted the veil and presented the new X-Class.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0147",
+      "text": "GPs who want to return to practice in Wales can have access to a package of measures to support the process.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0148",
+      "text": "For a varied selection of carefully selected original arts and crafts from artisans based in Pembrokeshire and Carmarthenshire, Wales you\u2019d do well to mark the dates of our next Craft Fairs in Narberth, Pembrokeshire.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0149",
+      "text": "PH21 Gallery as a new contemporary photography exhibition space was established in the Szkene Theatre at the Budapest University of Technology and Economics.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0150",
+      "text": "currently, the projectdesigner calendar also sets task times (for start or end date).",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0151",
+      "text": "2 New England     NE  16  1 plays  -1 yards  0:07   End of half.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0152",
+      "text": "Considering last fall\u2019s wet weather and the soggy fields this spring, farmers wonder about using inoculants on soybean seed in 2010.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0153",
+      "text": "Sometimes when I\u2019m out at a bar I\u2019ll order a whiskey sour, and I\u2019m usually disappointed because despite the name, it\u2019s not sour at all.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0154",
+      "text": "\"How beautiful are these rings?\nI\u2019m soooo in love with the designs of Giardinoblu.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0155",
+      "text": "Classic is a term that gets thrown around too much sometimes.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0156",
+      "text": "\u200bWe use a professional quality dual diesel/gasoline engine system that generates hot water, which allows us to use the ultra cleaning power of steam.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0157",
+      "text": "Anna Rispoli is an artist, she carries out plastic and performative work on the issues of shared property, town planning, collective identity and civic engagement.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0158",
+      "text": "Quartz is one of the most common and varied minerals on earth, and its abundant colors produce many gemstone types.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0159",
+      "text": "Telecoms Supermarket UK (TSUK) compares and offers best valued broadband for your home or business in Harrow.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0160",
+      "text": "Royal Dutch Shell Plc and Equinor ASA said they\u2019re committed to a project that will allow the export of natural gas from Tanzania.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0161",
+      "text": "With EDEM eliquid you may find your heaven on earth! This irresistible, watermelony sweet vape with the intense taste of dragon fruit is tough to put down and is just one of the flavors that put MAD JUICE on the map.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0162",
+      "text": "I have been using opinio for elections for five years and have always run against the criticism that the system administrator can potentially access intermediate results and thus in theory misuse these to influence the remainder of the voting.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0163",
+      "text": "There are few moments in life this fast paced, that take you this much by surprise.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0164",
+      "text": "An ultra luxurious resort-style compound located in Los Angeles\u2019 Bel Air hood recently landed on the market.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0165",
+      "text": "The return of Morning Style!\nMany of you have been asking me whether my regular fashion show, Morning Style, will be returning to QVC.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0166",
+      "text": "Need to make a doctor appointment for Tetralogy of Fallot (TOF) this week? Use Zocdoc to find doctors near you who take your insurance.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0167",
+      "text": "Salient CRGT provides federal civilian, defense, homeland, and intelligence agencies with expert depth in Agile software development, data analytics, mobility, cyber security, and infrastructure.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0168",
+      "text": "Original spare cable for the use with PolarFIS devices and old PolarBT BlueTooth PB01.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0169",
+      "text": "Almost every business is driven by technology and companies need skilled employees to fill their IT positions.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0170",
+      "text": "In 1972, snow storm covered the Andes Mountains, the small plane of 40-seat was flying through it.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0171",
+      "text": "\u25b2Students are shouting several slogans to guarantee the school's autonomy in front of Jogyesa Temple.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0172",
+      "text": "Aman Ullah is with Ro Nay San Lwin and 93 others.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0173",
+      "text": "Starting XI Prediction: Solskjaer to keep 4-3-3 formation with Lingard, Rashford, and Martial leading the attack against PSG?\nManchester United return to UEFA Champions League action against Paris Saint-Germain at Old Trafford on Tuesday evening.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0174",
+      "text": "Cyrsti's Condo: The Right or Wrong Person for the Job?\nThe Right or Wrong Person for the Job?\nI really don't know how many times I have sworn myself off the \"allure\" or lack of it from Caitlin Jenner.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0175",
+      "text": "Fairbanks author and wilderness guide Michael Engelhardt will sign copies of his new book \u2018American Wild: Explorations from the Grand Canyon to the Arctic Ocean\u2019 and also introduce \u2018Ice Bear\u2019, his cultural history of the polar bear, on Friday, October 7th from 5-7pm at the Fairbanks Art Association\u2019s Bear Gallery.",
+      "source": "c4",
+      "word_count": 50
+    },
+    {
+      "id": "prompt_0176",
+      "text": "Volunteers are needed to help with the Assembly for Children at the 99th International Assembly in July.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0177",
+      "text": "This section provides a tutorial example on how to call an RPC method defined a WSDL 1.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0178",
+      "text": "High quality Initial,and Buyer Supreme is our guideline to offer the ideal assistance to our shoppers.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0179",
+      "text": "Property giant Hammerson - one of three partners behind Birmingham's hugely successful Bullring shopping centre - yesterday shrugged off the depression hanging over the UK retail sector with strong first half results.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0180",
+      "text": "Anyone who has done a quick search on what to see in Norway certainly came across Preikestolen.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0181",
+      "text": "In the past five years the percentage of weekly mobile banking users has more than tripled \u2014 from 9% in 2010 to 30% in 2015 \u2014 while weekly branch visitors fell from 40% to 24% in the same time frame.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0182",
+      "text": "Mississippi State won the Southeastern Conference regular-season title one year after finishing in the league basement.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0183",
+      "text": "The 100% Polyester Spiderman Costume 2-Piece Kids Pajama Set is a sleepy set featuring your favorite Marvel hero! Webs not included! Sorry kids.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0184",
+      "text": "My husband is being posted to Darwin for work and we have decided to drive there.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0185",
+      "text": "This is a blog, and its got an RSS feed.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0186",
+      "text": "MARIKINA CITY \u2013 The Marikina City council is celebrating the Christmas season focusing on the city\u2019s rich culture and heritage, its growing shoe and food industries, as well as the contributions of the family in its growth and development over the last three centuries.",
+      "source": "c4",
+      "word_count": 44
+    },
+    {
+      "id": "prompt_0187",
+      "text": "Many schools, nurseries and public play-areas in Ackton WF7 6 have thermoplastic play area markings applied to the play surface to create a fun and stimulating environment where children can play educational games and develop their social skills with others.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0188",
+      "text": "Where is the mail stored in the filesystem?\nI have zentyal 3 with zarafa configured as the mail gateway.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0189",
+      "text": "We're a web design, web development and creative agency based in St Lawrence, Jersey, Channel Islands.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0190",
+      "text": "Starring Cast Rajesh Hamal, Sanchita Luitel, Dilip Rayamajhi, Deepak Chhetri, Simpal Khanal etc.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0191",
+      "text": "\"Bake me a pie or go away,\" I've literally had my son say that to me a few times.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0192",
+      "text": "Movers & Moving Companies in Randallsville, New York for every moving service.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0193",
+      "text": "What do you do in your free time? Of course some of you ,watch TV or play video games.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0194",
+      "text": "Linda McCluskey\u2019s scrapbook of memories is forged from oil paint and brush strokes.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0195",
+      "text": "MK Moshe Feiglin in a Knesset committee meeting, next to MK Ahmad Tibi, in 2014.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0196",
+      "text": "We understand that medical emergencies do occur outside of normal business hours and are very stressful for all parties involved.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0197",
+      "text": "SRID is a tedious and time consuming assay to perform.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0198",
+      "text": "We made it through another Queensland summer \u2013 even though we are breaking records this March with a dry and hot Autumn on the horizon! I hope you are all keeping cool and making the most of it.",
+      "source": "c4",
+      "word_count": 38
+    },
+    {
+      "id": "prompt_0199",
+      "text": "Justice studies is an interdisciplinary area that blends topics from humanities departments (e.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0200",
+      "text": "If you've been around traditional/paleo/real foodies for any length of time, the subject of coconut oil has probably come up.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0201",
+      "text": "Negative Pneumatic Toothed Clutch with Front Toothing, Closed with Springs Pressure, with Transmission.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0202",
+      "text": "I have already posted about some new lipstick launches but what about the eye shadows? Here is a selection of the most luxurious ones: Cle de Peau, Chantecaille and Tom Ford.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0203",
+      "text": "A phase II pilot study to evaluate use of intravenous lidocaine for opioid-refractory pain in cancer patients.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0204",
+      "text": "The Denver Board of Education opened the 2017-18 school year with an update on projects that include new construction, upgrades, heat mitigation and quality learning environments.",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0205",
+      "text": "You have found your Bremerton WA Tile Roofing Maintenance Contractor that will do quality Tile Roofing work for you!\nAt Ampro Roofing we have been the Tile Roofing Maintenance Contractor in Bremerton WA for our customers for years.",
+      "source": "c4",
+      "word_count": 38
+    },
+    {
+      "id": "prompt_0206",
+      "text": "Find Costume Contest Meme Halloween shopping results from Amazon & compare prices with other Halloween online stores: Ebay, Walmart, Target, Sears, Asos, Spitit Halloween, Costume Express, Costume Craze, Party City, Oriental Trading, Yandy, Halloween Express, Smiffys, Costume Discounters, BuyCostumes, Costume Kingdom, and other stores.",
+      "source": "c4",
+      "word_count": 44
+    },
+    {
+      "id": "prompt_0207",
+      "text": "The latest in Jazz North East\u2019s series of Schmazz gigs at the Jazz Caf\u00e9 featured British guitarists Mike Walker and Stuart McCallum.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0208",
+      "text": "3 Wives, in the same way submit yourselves to your own husbands so that, if any of them do not believe the word, they may be won over without words by the behavior of their wives,2 when they see the purity and reverence of your lives.",
+      "source": "c4",
+      "word_count": 46
+    },
+    {
+      "id": "prompt_0209",
+      "text": "Having recognized some of our childhood experiences and mistaken conclusions in parts 1 &2, here we continue to investigate the messages we received as children through people?s words, behaviors or attitudes.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0210",
+      "text": "Last Word on Sports is proud to present their hockey podcast, On the Power Play with Ben and Dave.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0211",
+      "text": "Every quarter we will be publishing the winning and highly commended Flash Fiction entries in our Short Fiction section.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0212",
+      "text": "Void Destroyer 2 Free Download Full Version RG Mechanics Repack PC Game In Direct Download Links.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0213",
+      "text": "We all know that labeling is deceptive and you have to be careful where you buy supplements these days.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0214",
+      "text": "Want to get the current Womens Fashion discounts and bargains from Aldo Free Vouchers.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0215",
+      "text": "The Graduate Law degree is a graduate entry course in law, completion of which forms the basis for admission to legal practice in New South Wales and Western Australia.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0216",
+      "text": "Shania Twain expected to break the charts with new album NOW!\nEven after a 15-year hiatus, she\u2019s still the one! Shania Twain is on pace to top the charts with her new album NOW.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0217",
+      "text": "RSS Feed for keyword: \"Orca Whales\"\nOrca whale watching off Northern Vancouver Island in British Columbia, Canada by kayak.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0218",
+      "text": "The Chapel was completed in 1874 under Mother Xavier Maguire's directions and forms part of the old convent.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0219",
+      "text": "The Canadian Chamber of Commerce in Korea (CanCham Korea) hosted its annual Maple Gala on the evening of March 21, 2014 at the Banyan Tree Club and Spa in Seoul.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0220",
+      "text": "Introducing the Multi-Language feature of the new iScripts eSwap barter network software and iScripts SupportDesk help desk platform! Included in the software are English, French, Spanish, and German as well as the open capability for any other language of your choosing.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0221",
+      "text": "Why is it important to learn horsemanship besides learning to ride? Safety is one very important reason - but also to have an enjoyable time together with your horse and not the fearful, exhausting fight because the horse and rider do not communicate well.",
+      "source": "c4",
+      "word_count": 44
+    },
+    {
+      "id": "prompt_0222",
+      "text": "Police Brutality - ACTS Law Firm in California | Abir Cohen Treyzon Salo, LLP.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0223",
+      "text": "I thought I was going to finish the 3rd season of the Wire tonight.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0224",
+      "text": "Indonesia - Eko Nugroho and \"Wayang Bocor\"\nEko Nurgoho is one of Indonesia's most provocative young artists whose style is a unique mix of Indonesia's rich traditions and popular culture tinged with dark humor.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0225",
+      "text": "At 72 years old, Robert Palov described himself as a busy man on the go.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0226",
+      "text": "Sometimes it is the things you see every day which inspire you.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0227",
+      "text": "Are you thinking of organizing a special day with your friends? Dallas Escalade Limousine Rental Services Transportation is the limo you want to have when entertaining your friends, family, wedding, prom dates with your closes friends.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0228",
+      "text": "Arameh Zargham O\u2019Boyle, of Mintz Levin, is the first female partner in the growing Los Angeles office.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0229",
+      "text": "Our #CarerConversations toolkit is now available to help you get involved with Carers Week 11 - 17 June 2018.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0230",
+      "text": "We are a German company, offering products like crude and refined oils, meat, natural products, refined products and derivatives, and other products like cement, aluminum, steel etc.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0231",
+      "text": "We need your support to help premature and sick babies have a healthier start in life.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0232",
+      "text": "Volunteers are vital to Thames Reach in our efforts to end street homelessness and support vulnerable and socially excluded people across London.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0233",
+      "text": "In the second book of the Harry Potter Series, \u201cThe Chamber of Secrets\u201d by J.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0234",
+      "text": "There is a huge potential for energy saving in the life support systems (LSS).",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0235",
+      "text": "Queen Elizabeth II has always been a strong champion of British couture - especially in her stunning 50s fashions.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0236",
+      "text": "US President Donald Trump took to Twitter Monday morning to announce that Rex Tillerson, 69th United States secretary of state, would be replaced by CIA Director Mike Pompeo.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0237",
+      "text": "The physician assistant (PAs) field has been named one of the \u201cBest Jobs in America\u201d according to CNN Money, Glassdoor and the Huffington Post.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0238",
+      "text": "You can get EZ-Builder Robot Control Software and try this out yourself.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0239",
+      "text": "The location of the July 15, 2002 flare is shown at left.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0240",
+      "text": "Hey there! I'm Antonio and id love to find a new friend in your furry friends.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0241",
+      "text": "Seasick Steve, Example & DJ Wire, Maverick Sabre, Sigma, Le Galaxie, Klingande, Lee \u201cScratch\u201d Perry, Gavin James, Jape, Krystal Klear, Kormac\u2019s Big Band, The Minutes, Alex Adair, R.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0242",
+      "text": "Health authorities in New Zealand said that about 200 passengers on the Dawn Princess ship became infected with the norovirus.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0243",
+      "text": "The eagerly anticipated Out NYC Urban Resort opened its doors to guests on March 1, 2012.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0244",
+      "text": "Our last competition for the Summertime Reading Competition is the funnest! Just leave a comment on this post, or submit a video or picture telling (or showing) us \u2018Your favourite place to read\u2019.",
+      "source": "c4",
+      "word_count": 33
+    },
+    {
+      "id": "prompt_0245",
+      "text": "I met with Secretary of the Air Force Heather Wilson to discuss the Administration\u2019s ongoing reforms to the national security space enterprise.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0246",
+      "text": "That must be frustrating , just when you are getting used to another one.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0247",
+      "text": "This is a placeholder page for Donald Sawyer, which means this person is not currently on this site.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0248",
+      "text": "Steren Speaker Cable Canada \u2013 Excellent Performance and Sound Quality for Most Speaker and Audio Equipment Connections.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0249",
+      "text": "Show of hands for everyone that's been confused by the relationship between Wes and Annalise on How to Get Away with Murder.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0250",
+      "text": "The plant-based revolution is gathering pace at Tesco, which has now announced plans to double its Wicked Kitchen range.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0251",
+      "text": "Wind River opens in theaters August 4, 2017, courtesy of The Weinstein Company.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0252",
+      "text": "2 story vinyl home in need of TLC, but some nice features and loads of potential.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0253",
+      "text": "Details: Siren and soulmate to the King of Night, Callypso Lillis survived the clutches of Karnon, the mad king, and his twisted prison.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0254",
+      "text": "By The Abyssinian | On May 13, 2015 | in Fun with Comments Off on Ethiopian food on The Simpsons!\nEat my Shiro! Check out the clip from The Simpsons! (23\u00d75).",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0255",
+      "text": "Located near I-90 and just off Route 62, Niagara Falls Boulevard, in the hub of the area\u2019s dominant retail corridor.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0256",
+      "text": "Stitch can replicate data from all your sources (including Shippo) to a central warehouse.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0257",
+      "text": "Pancakes are usually believed to be one of the best variations of weekend breakfast.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0258",
+      "text": "VR Transpoint is an experienced, diversified and skilled logistics provider \u2013 both on rail and road.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0259",
+      "text": "Here\u2019s what I found over the past week that I thought was interesting.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0260",
+      "text": "The armchair officials will have to find something else to do with their time in 2018, as the USGA has proclaimed that it will no longer take the calls of home viewers who ring in to report rules infractions on the players.",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0261",
+      "text": "We do most of the work here in our own lab so please be patient if we can\u2019t fit you in right away.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0262",
+      "text": "Swindon based live music promoters and band management specialists, Cereal Promotions & Management, recently instructed Netintent.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0263",
+      "text": "We have a fantastic new senior business development opportunity with a leading digital agency.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0264",
+      "text": "AN ACT TO AMEND SECTION 99-35-115, MISSISSIPPI CODE OF 1972, TO REVISE THE PRESUMPTION AGAINST RELEASE ON BAIL AFTER CONVICTION OF A FELONY; AND FOR RELATED PURPOSES.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0265",
+      "text": "It sounds nice doesn't it? I read it in a fanfiction and tried to find out where it was from but failed.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0266",
+      "text": "The madness of the 2012 NBA Draft, from Dion Waiters' rise to Kentucky's historic six-man draft class.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0267",
+      "text": "African/Lake Malawi cichlids have very specialised feeding habits that have been adapted so that they can survive in their natural habitat.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0268",
+      "text": "The Center for the Study of Culture, Politics and Society (CECUPS) is devoted to the sociological analysis of cultural and political subjects, in particular subjects placed in the confluence of those two realms or dimensions of social reality.",
+      "source": "c4",
+      "word_count": 38
+    },
+    {
+      "id": "prompt_0269",
+      "text": "Now on YouTube for you to watch over and over again.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0270",
+      "text": "After a night raiding two instances, killing Chimaeron and Cho\u2019gall, we took a nice relaxing break to the waters of Vashj\u2019ir.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0271",
+      "text": "McCormick Care Group\u2019s strategic plan for 2016 to 2019 reaffirms the organization\u2019s commitment to be recognized as one of Canada\u2019s leaders in innovative dementia care by 2022 through robust staff development and a strategic research plan.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0272",
+      "text": "This is what makes us the best choice for your next form or survey.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0273",
+      "text": "This item is fully hand embroidered with shiny silky threads cushion cover.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0274",
+      "text": "19/06/2014 \u00b7 Today the average American\u2019s health insurance payments fluctuate once a year.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0275",
+      "text": "By Cecile Green and Rebecca Fisher-McGinty, republished and edited from Round Sky Solutions blog.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0276",
+      "text": "Mason Jar Taco Salads are easy to make and make the week ahead a breeze with having a nutritious lunch ready to go! Features layered lettuce, tomatoes, pepper, cheese, black beans and a creamy dressing.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0277",
+      "text": "Come join us in celebrating the release of Greenville writer (and Presbyterian College professor) Terry Barr's first book of essays, Don't Date Baptists and Other Warnings from My Alabama Mother.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0278",
+      "text": "Hot Mess to Mindful Mom is a new book written by Ali Katz.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0279",
+      "text": "Christian Tamburr performed with his trio and as musical director and producer for the evening of musical entertainment.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0280",
+      "text": "Over last weekend while I was reading the newspaper, I came across an article by Janice Tay, a freelance writer, who was studying in a Japanese language school in Kyoto.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0281",
+      "text": "Somnath Temple is one of the twelve jyotirlinga in India.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0282",
+      "text": "Pill box Olimp Sport Nutrition - container for capsules / tablets is a very practical solution for active people who use regular supplements.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0283",
+      "text": "Over the past century, Leviton's electrical components have made them a household name.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0284",
+      "text": "Lancashire agency Workhouse Marketing has appointed former account director Mark Camp to the position of director of operations.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0285",
+      "text": "Both the federation of states and the federal super-state describe the same zero-sum game from different angles.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0286",
+      "text": "The design of the wine room was created utilizing a reclaimed door and wood from a barn located on the property.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0287",
+      "text": "Hours after a lower court here sentenced him to five years in jail for a hit and run accident that killed one man in 2002, Bollywood actor Salman Khan was granted interim bail for two days by the Bombay High Court on Wednesday.",
+      "source": "c4",
+      "word_count": 43
+    },
+    {
+      "id": "prompt_0288",
+      "text": "Cesspool and sewer problems are dreaded by homeowners everywhere, but with the proper support and maintenance, things don't have to reach critical mass - Help! Cesspool & Sewer Service of Long Island are experts in ensuring that your cesspool worries are taken care of in a discreet and professional manner.",
+      "source": "c4",
+      "word_count": 50
+    },
+    {
+      "id": "prompt_0289",
+      "text": "UNStudio has joined forces with HPP Architects to create a consortium (UNS + HPP) to carry out the next phases of their winning project at the architectural design competition for FOUR Frankfurt.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0290",
+      "text": "Originally, from Chicago, now living in Hong Kong, Jeanne studied improvisation in Chicago.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0291",
+      "text": "Biomedics 1 Day Extra are daily replacement disposable contact lenses by CooperVision Hydron.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0292",
+      "text": "Hurrah! A cooperative worldwide effort to rescue Thailand children trapped in a flooded cave rescued them all in less than 3 weeks from the time they entered the cave to the time of their rescue.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0293",
+      "text": "Emeritas Kerr and his Tocs Borderers patrol are ambushed by Yordist insurgents whilst on patrol.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0294",
+      "text": "Entering the 12th floor of the Hangzhou National Animation Industry Base, the only tip-off that you haven\u2019t stepped into an internet bar is the absence of smoke.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0295",
+      "text": "The Western Shoshone call themselves Newe, \u201cThe People,\u201d and they refer to their ancestral lands as Newe Sogobia, \u201cThe People\u2019s Land.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0296",
+      "text": "\u201cWhen I received my diagnoses of thyroid cancer I went into total shock.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0297",
+      "text": "The distance from Thabeng to Sonop is 84 kilometers by road.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0298",
+      "text": "If data can be HACKED or STOLEN, STOP using REAL data and contact us today as we have the Encryption Solution more secure than any Encryption!\nOur Team provides several MicroToken solutions that eliminate the vulnerability of storing and sending real data.",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0299",
+      "text": "The Gola Active Lupus is a lightweight infants\u2019 trainer that is perfect for fast-paced fun activities.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0300",
+      "text": "Over the past five years, I\u2019ve analyzed data on a wide range of products from lip balm to dog food, from potato chips to kefir.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0301",
+      "text": "If Raheem Hassan had been a non-Muslim who threatened to kill his Muslim colleagues, do you think criminal charges against him would have been dropped if he agreed to stay out of trouble and go into counseling? Neither do I.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0302",
+      "text": "Amber Lilyestrom, an amazing branding and business strategist, dreamed of being a stay at home mama well before having a child.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0303",
+      "text": "This single level home in a quiet court delivers an exceptional opportunity to enter the market or add to your portfolio.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0304",
+      "text": "I hope you, your kitties, family, friends and loved ones have plenty of blessings to share this holiday season.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0305",
+      "text": "Tripp Lite's NetController 8-port USB/PS2 KVM Switch is an affordable, highly flexible enterprise class KVM Switch.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0306",
+      "text": "Lurchers & Longdogs is the title of one of my favourite books written by EG Walsh.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0307",
+      "text": "According to the study targeted on a group of 38 adult cats, which has lasted for four years, cats eat more food in the season of winter therefore, their owners should provide the pets with cat-food during this period of time.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0308",
+      "text": "University of Utah track and field athlete Lauren McCluskey was found shot dead Monday night in the backseat of a vehicle outside a campus dormitory, according to university police.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0309",
+      "text": "UChicago chose a Class Day speaker in line with its own hollow ideals.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0310",
+      "text": "If you are looking for CHEVROLET AVALANCHE Valve Spring or any other replacement auto parts for your CHEVROLET AVALANCHE , then you have come to the right place.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0311",
+      "text": "When it comes to divorce in Salt Lake City, each party has a lot to lose\u2013especially if you have children or significant assets.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0312",
+      "text": "Decreasing biodiversity in an ecosystem can increase the spread of disease, research suggests.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0313",
+      "text": "Irish crime thriller at its best, Stuart Neville is a fantastic writer.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0314",
+      "text": "The company's main products include:stone crushing plant project report india,mining machinery, supporting equipment, safety drills and other three major categories of dozens of varieties.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0315",
+      "text": "Beginners BBQ Class Taking Place in Missoula!\nDo you want to get better at making delicious BBQ? You will have the opportunity, put this on your calendar now.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0316",
+      "text": "Prospective tiny home buyers in Bullhead have options as to how to build, or who can build their tiny home.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0317",
+      "text": "It was time to pack up camp and head north.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0318",
+      "text": "The ATO is reviewing its guidance material on ATO ID 2015/10 to make clear its position on buy-sell agreements after some industry backlash earlier this year.",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0319",
+      "text": "Jessie J is coming to \"Bang Bang\" collaborator Ariana Grande's defense against those nasty diva rumors.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0320",
+      "text": "Did you know that reviews are very beneficial? A review is assessment of something in order to institute change if necessary.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0321",
+      "text": "How much does an ISES individual membership cost?\nAnnual rate * = annual rate for people residing in lower-income countries.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0322",
+      "text": "The safety and security of commercial office buildings has been a primary focus of BOMA/GLA\u2019s public policy efforts for many years.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0323",
+      "text": "After Kevin\u2019s horrific leg injury, everyone is asking: will he ever play basketball again? Dr.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0324",
+      "text": "We are changing our name on the 31st May 2016: Vysionics ITS Ltd will now be JENOPTIK Traffic Solutions UK Ltd.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0325",
+      "text": "56 amazing Lollipop Pictures images in these Lollipop Pictures group starting with L letter.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0326",
+      "text": "Yesterday Andrew accompanied me to St Vincent\u2019s nuclear Medicine department for a Sestamibi Scan, called \u201d Mibi\u201d for short, of my heart.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0327",
+      "text": "After a hot hot hot spruce bath and some linden/elderflower infusion I find myself in bed, floating through worlds, my bones burning and my mind drfiting up and up.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0328",
+      "text": "The city of Augusta is located in Georgia near the state's border with South Carolina.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0329",
+      "text": "Want to enjoy your drink at any time? Apparently you need a portable cup such as the collapsible shot glass.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0330",
+      "text": "Here you will find solutions for all your mobile power supply needs to provide power on the go for all your mobile devices such as smartphones, laptops, tablets and cameras.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0331",
+      "text": "This topic contains 0 replies, has 1 voice, and was last updated by Lodewijk Luijt 1 year ago.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0332",
+      "text": "As I have been discussing the magic of wordpress themes before.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0333",
+      "text": "Come rain or shine, it seems everyone relishes our relish.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0334",
+      "text": "White cotton t-shirt, ribbed crewneck, back central seam detail, front graphic print, oversized fit.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0335",
+      "text": "March 30, 2016 - The International Society of Automation (ISA) and its Strategic Partner for Calibration, Beamex, Inc.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0336",
+      "text": "If you would like to reach us via email, please use the form below.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0337",
+      "text": "There\u2019s an app for everything under the sun, and you can bet that there\u2019s an app to help you get better with your golf spwing.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0338",
+      "text": "By connecting Favro to your Microsoft or Google Calendar, start and due dates on cards that are assigned to you will automatically show up in your calendar.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0339",
+      "text": "Benchmark Transmission & Auto Care is a full-service automotive transmission repair business that has been serving the Newark, Middletown, New Castle, and Claymont areas since 1967.",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0340",
+      "text": "Please Take a few minutes and contact us by filling out the form below to so we can get your next one of a kind custom guided fishing Expedition started!!\nA Group of more than 2 anglers may require additional Guides.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0341",
+      "text": "Here you are able to download free fonts beginning with letter A.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0342",
+      "text": "MAMADOU SAKHO remains unavailable for selection for Liverpool's Europa League semi-final first leg clash with Villarreal in Spain on Thursday (8.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0343",
+      "text": "A simple framework for developing a concept beneficiation flow sheet.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0344",
+      "text": "We're Brunswick Cushion Company from Brunswick, Maine and we serve the greater Maine and New England area - including your town of Rumford, Maine.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0345",
+      "text": "If the summation of data production rate T(t) and amount of data in buffer B(t) is never less than consumption rate C(t), there would never be net decreases in the buffered data.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0346",
+      "text": "I competed in my first ever triathlon yesterday, which also marked the first time wearing spandex outside the house (photo intentionally deleted).",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0347",
+      "text": "BEST SHINING MOMENT: Doggedly making his way through the fields of France to Dunkirk, holding on to the hope that he will be reunited with his true love.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0348",
+      "text": "Come test your luck on the best slot machine app in the app store.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0349",
+      "text": "A Bullseye View \u201cPerspectives\u201d is a forum for Target\u2019s top executives to share their point of view on everything from industry trends to best business practices.",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0350",
+      "text": "George Wales visits The Good Earth Chinese Restaurant in Wandsworth Common.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0351",
+      "text": "How do you pronounce fashionables in English? Pronunciation of fashionables in English, a free online verbalizing English dictionary.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0352",
+      "text": "In the bay off Reykjavik, Iceland, commercial whaling meets commercial whale watching.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0353",
+      "text": "Funding for scholarships is in accordance with Georgia\u2019s unclaimed property laws, O.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0354",
+      "text": "Far Left Van Jones Admits that Trump Can Win and Gives Major Warning to Democrats - Video - Stumpin' For Trump!\nCNN contributor and former Obama aide Van Jones put out a warning to his fellow Democrats on Friday: Donald Trump is probably going to win the White House.",
+      "source": "c4",
+      "word_count": 49
+    },
+    {
+      "id": "prompt_0355",
+      "text": "Blac Chyna and Rob Kardashian will certainly have their hands full on their new reality show when their baby girl arrives.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0356",
+      "text": "Vashikaran Specialist Chandigarh is a black magic study of attraction, by which you can attract your partner, Girlfriend,Wife, Husband Anything that is living! From ages it\u2019s going in India and everywhere in the world! It\u2019s A Science for Welfare of Mankind.",
+      "source": "c4",
+      "word_count": 41
+    },
+    {
+      "id": "prompt_0357",
+      "text": "It\u2019s November! The time when business owners\u2019 thoughts turn to planning and year-end tax saving strategies.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0358",
+      "text": "Fabulous Large Extending Dining Table Large Extending Oak Dining Table Living Room Decoration \u2013 Here\u2019s some pictures of design ideas for your home interior design related to large extending dining table.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0359",
+      "text": "It's safe to say that the past two weeks have been the most difficult that Prime Minister Jacinda Ardern and the Labour-led Government have faced.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0360",
+      "text": "WATERLOO, Iowa \u2013 The VGM Group has pulled together suggested talking points for providers who plan to comment on CMS\u2019s proposal to include vents in its next round of competitive bidding.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0361",
+      "text": "Below is a sample of the growing body of books on the topic of Lewy body dementia for family caregivers.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0362",
+      "text": "Learn the fundamentals of Flash as we guide you through this comprehensive introduction to the leading interactive-design program.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0363",
+      "text": "Sign up to Lineout to stay up to date with all of the latest RUPA news / Thanks for subscribing!\nWith Rugby World Cup (\u201cRWC\u201d) underway the eyes of the world are on our sport.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0364",
+      "text": "Veronica is all what you want in a pug! Fun, lovable, wrinkles and more.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0365",
+      "text": "Boynton Beach Map Boynton Beach Florida Map is just one of the many collections of Sample Resume Reference that we have on this website.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0366",
+      "text": "How to unblock ABC Go UK outside US? Watch ABC in the UK on Apple TV, iPhone, iPad, Android, PC or Mac.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0367",
+      "text": "Water Media Paper - 5x7\" 11x17\"\nColor Burst - Pthalo Green, Terra Verte, Fuchsia, Orchid, Yellow Ochre, Merlot.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0368",
+      "text": "CTI allows a computer to interact with the telephone, e.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0369",
+      "text": "o beFresh from its unveiling at the Paris Show, BMW\u2019s latest G20-generation M340i looks to reassert Munich\u2019s position as the driver\u2019s choice in its class.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0370",
+      "text": "Time-saving detangling conditioner to nourish and replenish any moisture that your curls may be lacking to reduce the appearance of dryness, frizz, and breakage.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0371",
+      "text": "If you are going to be at ISTE in Denver this year, come join coffeeEDU one morning.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0372",
+      "text": "At Digital Republik, we're looking for interns who love to ask questions and have an innate curiosity to learn what goes on inside a cutting-edge Digital Agency.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0373",
+      "text": "Deportivo is finally responding the questions regarding the polemic case with Vecindario; the lawyers of the club aren\u2019t only saying that the suspension of Oltra\u2019s license is unfair, but also accused the RFEF of been attacking Depor.",
+      "source": "c4",
+      "word_count": 37
+    },
+    {
+      "id": "prompt_0374",
+      "text": "Selling a property on Sunrise?\nViewing highly recommended of this ground floor Southeast facing apartment.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0375",
+      "text": "membership fees and with many users renewing their accounts, although the overall share of Internet traffic using online dating services in the.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0376",
+      "text": "Mechanics in Splatoon which appear primarily in the singleplayer campaigns, Octo Valley and Octo Canyon.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0377",
+      "text": "I love the summer bounty! The fresh vegetables and fruit are so colorful and succulent, who can resist eating these vibrant beauties? Our bodies thrive on raw plant-based foods.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0378",
+      "text": "Georgetown \u2014 Sally Long, a long-time resident of the Georgetown area, died Wednesday the 18th of June at Sun Bridge Healthcare Center.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0379",
+      "text": "The Gubernatorial Candidate of the All Progressives Congress (APC) in Akwa Ibom State, Obong Nsima Ekere, has promised to rehabilitate victims of the violence that ravaged Ukanafun Local Government Area in the last three years when he becomes Governor on May 29, 2019.",
+      "source": "c4",
+      "word_count": 43
+    },
+    {
+      "id": "prompt_0380",
+      "text": "Natasha Hutchison, originally from the United States, relocated to the Highlands to study part time on our MSc Sustainable Mountain Development.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0381",
+      "text": "Kick start your Kashmir holiday tour with arrival at Srinagar.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0382",
+      "text": "Colette has extensive experience in the beauty industry and her passion and dedication ensure an exceptional service to each and every customer.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0383",
+      "text": "On the 12th April 2017 Centrica Storage Ltd announced that injections at Rough, UK's biggest storage facility, will not take place until May 2018 at the earliest, following increasing concern about the condition of the majority of the wells.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0384",
+      "text": "Politico, which broke the PR story, reports, \u201cThe group circulated a memo to reporters and producers late Monday that discouraged them from airing the undercover videos, arguing that they were obtained under false identification and violated patient privacy.",
+      "source": "c4",
+      "word_count": 38
+    },
+    {
+      "id": "prompt_0385",
+      "text": "The OTR 1840 is a CWDM Fiber Optic to SDI transmitter and receiver combined in a compact self contained package.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0386",
+      "text": "The perfect 3 step strategy that turns losing FB campaigns into high quality leads\u2026 and convert leads into high paying customers.",
+      "source": "c4",
+      "word_count": 21
+    },
+    {
+      "id": "prompt_0387",
+      "text": "Everyone has their own secret destinations to enjoy their emotional feelings whether it may be adults or children or even old peoples.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0388",
+      "text": "This past summer a pregnant woman was punched in the face while walking along a street in Brooklyn.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0389",
+      "text": "joel mayward: Feeling stressed, but looking good!\nFeeling stressed, but looking good!\nWe're getting ready for our trip to Arizona today by doing lots of laundry and thinking through everything we need.",
+      "source": "c4",
+      "word_count": 32
+    },
+    {
+      "id": "prompt_0390",
+      "text": "Expressing yourself by sharing photos on Instagram is a buzz especially when the service is backed up by Facebook.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0391",
+      "text": "On of the key elements for most cloud solutions and hosting environments is networking.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0392",
+      "text": "Silver Sword Necklace Pendant and Bronze and Silver Shield Earrings for the women who understand that we are both protectors and when necessary, warriors.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0393",
+      "text": "Cummins C80 D6, 80kW Diesel Generator, 277/480V 3-Phase, Weather Enclosure - Cummins 80kW Diesel Generator sets are fully integrated power generation systems providing optimum performance, reliability and versatility for stationary standby and prime power applications.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0394",
+      "text": "Ouanga Bay used to be the spot for spending relaxing weekends.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0395",
+      "text": "Our consultation on draft standards and service specifications closed on Monday 8 December, and we\u2019ve received more than 500 responses, which are currently being analysed.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0396",
+      "text": "Troy King Back in the Game With Big Money From Small Donors \u2013 Taking Alabama Back!\nA campaign finance report filed today shows former Republican Attorney General Troy King is back in the game, raising over $130,000.",
+      "source": "c4",
+      "word_count": 37
+    },
+    {
+      "id": "prompt_0397",
+      "text": "This title is a comprehensive account of the key aspects of medical leadership.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0398",
+      "text": "this 15 and 1/2\" ling necklace is a Y shaped.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0399",
+      "text": "There are so many ways to work on handwriting without actually using a pencil.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0400",
+      "text": "My stepson decided he wanted a Pokemon birthday this year.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0401",
+      "text": "Thanks to USDA Rural Development\u2019s Rural Utilities Service funding and Home Communications, Inc.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0402",
+      "text": "We focus on bringing the PANASONIC CGR-B/202A1B replacement Charger of high quality to UK customers and desire our customers can buy their satisfying PANASONIC chargers, the Input: 100V-240V, Output: 12V, 0.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0403",
+      "text": "** We'll never share your email address and you can opt out at any time, we promise.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0404",
+      "text": "Calisthenics based functional fitness studio, MultiFit offers strength based training with the correct form of gym workout.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0405",
+      "text": "Foil plaid lycra and spandex shortall with metallic slinky insets.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0406",
+      "text": "In China, the prevalence of tooth decay among 12-year-olds increased nearly 35 percent from 2005 to 2015.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0407",
+      "text": "Apple Swift application development services to optimize business performance and drive innovation.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0408",
+      "text": "3rd March 2015 - A new UN report on the global drug situation has highlighted the widening rift between countries on the issue of the death penalty for drug offences.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0409",
+      "text": "Chronic Kidney Illness (CKD) is recognized by a decrease in Glomerular Filtration Rate (GFR) because of a lower in functioning of nephrons throughout the kidney and/or proteinuria additional to break down of the glomerular filtration buffer and incomplete tubular reabsorption.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0410",
+      "text": "The question arises, of course, \u201cWho are or what are they calling?\u201d Some say that the cry is for the four horsemen to come forth.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0411",
+      "text": "Are you planning on a trip by road? But as you know hiring a car from Mathura to AGRA can get very hectic especially if you do not planned in advance.",
+      "source": "c4",
+      "word_count": 31
+    },
+    {
+      "id": "prompt_0412",
+      "text": "Can someone tell me what the distance between the feet of the 2019 Q70R (QN75Q70RAFXZA)? I am expecting delivery of it and want to know if my current furniture console is wide enough to hold the stand.",
+      "source": "c4",
+      "word_count": 37
+    },
+    {
+      "id": "prompt_0413",
+      "text": "Not feeling well today, so back in bed at eleven in the morning.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0414",
+      "text": "This is the naamyaa directory listing for Barclays in Skelmanthorpe.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0415",
+      "text": "Vans is hoping to prove its credentials as the skateboarder brand of choice with the opening of a new skateboard park and creative hub in London.",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0416",
+      "text": "It\u2019s the Capital\u2019s first 24-hour Television Channel and it is on air!\nLondon Live says during its broadcasts it will be offering fresh and new content devoted exclusively to an estimated 9 million diverse viewers.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0417",
+      "text": "The most excelling grading skills are seen in the students who are preparing out with our guides for their updated video training preparation.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0418",
+      "text": "Continue reading \"The Daily 3: What Makes Me Happy\"\nI dig the design you picked! I\u2019m excited to read more.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0419",
+      "text": "Information Security Risk Awareness Programs in K-12: Is This the Right Approach?\nCopyright \u00a9 1996-2017 TIIJ.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0420",
+      "text": "Well handled finances ensures both parties are satisfied with the bill.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0421",
+      "text": "Stefano Guzetti is a composer, producer and sound designer based in Sardina, Italy.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0422",
+      "text": "Expand your clientele, meet and network with potential business partners and make new business contacts.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0423",
+      "text": "In a small bowl, combine fennel, capers, lemon juice, parsley and olive oil and set aside.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0424",
+      "text": "This month some important Walmart news did not get the attention it deserved.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0425",
+      "text": "Does your child(ren) have special dietary requirements?\nDoes your child(ren) have allergies?\nPlease specify which child along with the details of the allergies.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0426",
+      "text": "Select a trusted local experienced plumbing professional when you feel the need to patch up boiler difficulties in your area urgently in Lewisham BR3.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0427",
+      "text": "Schwarz has been the president of the Greater Cleveland Film Commission for over ten years.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0428",
+      "text": "This homemade Scotch Beef Pot Noodle is a meal-in-a-jar!\nIf you want to make authentic Scotch- this info would be of use.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0429",
+      "text": "Apple has announced a host of services from Apple TV+ for video streaming to a credit card offering to disrupt the space.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0430",
+      "text": "The brand identity of an airline carrier is critical to its survival.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0431",
+      "text": "Last night a few of us from The Bier Abbey had the opportunity to stop down the Capital Region\u2019s newest brewery, Rare Form Brewing Company, meet owners Kevin Mullen and Jenny Kemp, check out the new space, and of course try some beers they had on tap.",
+      "source": "c4",
+      "word_count": 47
+    },
+    {
+      "id": "prompt_0432",
+      "text": "Instagram decided on the change after a public outcry following Ms Russell\u2019s suicide.",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0433",
+      "text": "What\u2019s the news? A couple of weeks ago, Instagram promised you\u2019d be able to download your data from its servers.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0434",
+      "text": "God didn\u2019t set us up for an angry rejection but for salvation by our Master, Jesus Christ.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0435",
+      "text": "Melt margarine in skillet and lightly fry onion, pepper and celery until tender crisp.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0436",
+      "text": "For the month of April only: Receive Dermapen 4 Face & Neck Treatment + An Alginate Mask + IonZyme Machine Treatment for only R1,500 (all inclusive).",
+      "source": "c4",
+      "word_count": 26
+    },
+    {
+      "id": "prompt_0437",
+      "text": "Parenting Podcasts: You Aren\u2019t Alone!\nWhen you follow someone online, you get a glimpse into their life.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0438",
+      "text": "NC series toilets were installed in 26 patient bathrooms as part of the renovations performed at the Bielefeld hospital.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0439",
+      "text": "A good honours degree in chemistry, pharmacy, pharmaceutical science, pharmacology, biological science or biomedical science.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0440",
+      "text": "Know Buckeye Trail Class of 2001 graduates that are NOT on this List? Help us Update the 2001 Class List by adding missing names.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0441",
+      "text": "Chicken wings are all-American and teriyaki is an all-Japanese method of cooking.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0442",
+      "text": "Introduction Letter For Resume Sample Of Cover Letter For Fresh Graduate Accounting Cover Resume Cover Letter Sample Pdf Uploaded by on Sunday, December 9th, 2018 in category fake resume generator.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0443",
+      "text": "The rich get richer and the poor get poorer eh?\nOr is it the rich think different and play by a different set of rules?\nDo the rich take responsibility and action?\nPoor people believe 'Life happens to me.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0444",
+      "text": "So many things happening this weekend!\nThe highly anticipated PBS Kids in the Park festival is tomorrow, Saturday, June 21.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0445",
+      "text": "Mark Frigon is a senior product manager with IBM\u2019s Enterprise Marketing Management organization, a key group involved in leading IBM\u2019s Smarter Commerce initiative.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0446",
+      "text": "There's no better way to honor a bride-to-be than with a bridal shower, but where do you start? Here's your step-by-step guide to everything you need, from picking out the bridal shower invitations to making sure all of the guests have a blast.",
+      "source": "c4",
+      "word_count": 43
+    },
+    {
+      "id": "prompt_0447",
+      "text": "When you confirm your enrollment at the school of choice, your decision seems final.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0448",
+      "text": "Earn monthly interest on our Citibank Time Deposits (also known as Fixed Deposits).",
+      "source": "c4",
+      "word_count": 13
+    },
+    {
+      "id": "prompt_0449",
+      "text": "Constant development in Unmanned Aircraft System (UAS) technologies results in evolving aircraft, instrumentation, and control programs of these systems.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0450",
+      "text": "Beskara 5000 with LA-5000 300 watts (150 watts x 2 , 8ohms) power output, built-in 13 steps key control for entry level karaoke enthusiasm.",
+      "source": "c4",
+      "word_count": 24
+    },
+    {
+      "id": "prompt_0451",
+      "text": "Become Haimrik, a young scribe trying to make a living in a medieval town full of warriors, sorcerers, dragons and dragon-riding sorcerer-warriors.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0452",
+      "text": "President Donald Trump returned to Washington, DC on Monday for a very important event.",
+      "source": "c4",
+      "word_count": 14
+    },
+    {
+      "id": "prompt_0453",
+      "text": "What\u2019s wrong with this sentence? It\u2019s active, complete, and properly punctuated\u2026What could it be?\n\u2018In terms of\u2019 is one of the worst stock phrases in formal business writing.",
+      "source": "c4",
+      "word_count": 28
+    },
+    {
+      "id": "prompt_0454",
+      "text": "PLAC ZONE ENTRIES: Click here for the final entries for Parramatta.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0455",
+      "text": "Low profile acoustic cabinet fans, manufactured from galvanised sheet steel and internally lined with 50mm thickness of fireproof acoustic insulation (M0), with sound-absorbent insulation at the inlet.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0456",
+      "text": "Science experiment: Try taking a deep breath through an average soda straw.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0457",
+      "text": "\u201d It may seem surreal, but as work continues to decommission damaged reactors at the Fukushima No.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0458",
+      "text": "Paula Anderson was certified as a Master Clinical Hypnotherapist in 2000 and immediately opened her private practice.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0459",
+      "text": "There are 16 top-rated holiday decorating services in your area.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0460",
+      "text": "The Duplicates by VIN report shows invoices that have both the same VIN and the same service, so that you can see if any service was done for the same vehicle more than once.",
+      "source": "c4",
+      "word_count": 34
+    },
+    {
+      "id": "prompt_0461",
+      "text": "Nothing gay found in this area tagged with Hoegaarden, sorry honey.",
+      "source": "c4",
+      "word_count": 11
+    },
+    {
+      "id": "prompt_0462",
+      "text": "A special indicator instead of aquarium water permits direct measurement of the CO2 level in mg/L.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0463",
+      "text": "The High brightness is being compared to 350 Watts conventional xenon light source that can be utilized for critical illness like laparoscopy without any problem and with utmost ease.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0464",
+      "text": "Traveling through Virginia to visit a close friend and family, I parked my car in Richmond.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0465",
+      "text": "This specification covers the requirements for hose and hose assemblies (see 6.",
+      "source": "c4",
+      "word_count": 12
+    },
+    {
+      "id": "prompt_0466",
+      "text": "The Hawaii man who was fired after issuing the false ballistic missile alert in mid-January told reporters Friday that he was very upset over the incident but remained adamant that it appeared, at the time, to be a real-life attack.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0467",
+      "text": "If you're a leaseholder of a property from us, you can find out more about what your leasehold includes and what to do if you want to make changes.",
+      "source": "c4",
+      "word_count": 29
+    },
+    {
+      "id": "prompt_0468",
+      "text": "Amusing Fixtures Chrome Ideas Wall 8 Light Bathroom Fixture Lights Amusing Bathroom Light Fixtures Chrome Ideas Savoy House Fairfield Inch Wide Bath.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0469",
+      "text": "LOS ANGELES -- USC pitcher Ian Kennedy (Huntington Beach, Calif/La Quinta HS) was named today to the 2004 Baseball America Freshman All-America Team.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0470",
+      "text": "The Champion work \u201cUncle Ian III (Into the Unknown\u2019, with artist Louise Jenkins, and her cousin David whose father sat for the portrait.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0471",
+      "text": "The new level pack for Dummy Defense has been released.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0472",
+      "text": "\"At this point, we're more concerned about the risk of a downgrade than a default,\" said Terry Belton, global head of fixed income strategy at JPMorgan Chase.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0473",
+      "text": "Last summer I took a cross-country road trip with a group of people driving different types of electric vehicles.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0474",
+      "text": "FULL-SCREEN MODEMODE: Click PLAY, then pass your mouse over the bottom right corner of the video screen.",
+      "source": "c4",
+      "word_count": 17
+    },
+    {
+      "id": "prompt_0475",
+      "text": "Barbara Brown Taylor is the Butman Professor of Religion at Piedmont College in rural northeast Georgia.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0476",
+      "text": "T he popular YouTuber Lilly Singh who is more prominent as Superwoman is genuinely making marks.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0477",
+      "text": "The Telemetry Distribution Board is a very useful addition when you have multiple devices to connect to your telemetry output, with this distribution board you can separate RX/TX signals between multiple devices like Minim OSD, IO Board, Radio modems etc.",
+      "source": "c4",
+      "word_count": 40
+    },
+    {
+      "id": "prompt_0478",
+      "text": "Meet the fighters post event to see who take homes fight of the night bonuses.",
+      "source": "c4",
+      "word_count": 15
+    },
+    {
+      "id": "prompt_0479",
+      "text": "If you want to have a unique experience hiking in the forest to find the elephants and observe their natural behaviours in their home environment, Kindred Spirit Elephant Sanctuary is the right place for you.",
+      "source": "c4",
+      "word_count": 35
+    },
+    {
+      "id": "prompt_0480",
+      "text": "A mattress for side sleepers? What about a mattress for back or stomach sleepers? Why is there a mattress designed specifically for side sleepers? The mattress must meet the unique needs that a side sleeper needs.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0481",
+      "text": "The ebook makes a speciality of geological historical past because the severe think about making a choice on the current biodiversity and landscapes of Amazonia.",
+      "source": "c4",
+      "word_count": 25
+    },
+    {
+      "id": "prompt_0482",
+      "text": "This very well presented Pool View apartment is located in the heart of the very popular Cabo Roig strip, in the Playamarina 1 complex building, with lobby, reception, with communal pool, pool bar, and underground garage.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0483",
+      "text": "A good franchise lead questionnaire is going to produce quality leads, which is one responsibility of an effective sales VP.",
+      "source": "c4",
+      "word_count": 20
+    },
+    {
+      "id": "prompt_0484",
+      "text": "New West Ham United striker Lucas Perez undoubtedly took the chance to move to East London in order to revive his stalling career in the Premier League while with Arsenal.",
+      "source": "c4",
+      "word_count": 30
+    },
+    {
+      "id": "prompt_0485",
+      "text": "Today's crossword puzzle clue is a cryptic one: Type of party \u2013 ring mobile phone to get through.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0486",
+      "text": "Deakin University Melbourne Australia has recognised Institute of Certified Management Accountants of Sri Lanka (CMA Sri Lanka) Professional Program Foundation and Operational Level for credit transfer to the second year of Deakin University M300 Bachelor of Commerce Degree program.",
+      "source": "c4",
+      "word_count": 39
+    },
+    {
+      "id": "prompt_0487",
+      "text": "I think this is one of the most interesting pieces of researching in epidemiology and profound effects on society I have ever seen.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0488",
+      "text": "Mahatma Gandhi1 once said, \u201cThe world provides enough for every man\u2019s need but not for every man\u2019s greed.",
+      "source": "c4",
+      "word_count": 18
+    },
+    {
+      "id": "prompt_0489",
+      "text": "Summary: An introduction to historiography and the theory of counterfactuals.",
+      "source": "c4",
+      "word_count": 10
+    },
+    {
+      "id": "prompt_0490",
+      "text": "The worlds of ancient finance and cryptocurrency have continually been divided, for restrictive and technical reasons.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0491",
+      "text": "The Arlington County Board plans to vote Saturday afternoon on giving Amazon $23 million and other incentives to build a headquarters campus in Crystal City, but only after hearing scores of northern Virginia residents and advocates testify for or against the project.",
+      "source": "c4",
+      "word_count": 42
+    },
+    {
+      "id": "prompt_0492",
+      "text": "injury We use a combination of techniques for the treatment of sprains, strains, painful or stiff joints as well as back and neck pain to promote your own self healing, bringing the body back into balance.",
+      "source": "c4",
+      "word_count": 36
+    },
+    {
+      "id": "prompt_0493",
+      "text": "How many backlinks per day for new site?\nDiscussion in 'Black Hat SEO' started by Omoplata, Dec 3, 2010.",
+      "source": "c4",
+      "word_count": 19
+    },
+    {
+      "id": "prompt_0494",
+      "text": "HOW did they sneak this through?? I thought they said they wouldn't!!\nWe don't have emoticons angry enough to express how I feel.",
+      "source": "c4",
+      "word_count": 23
+    },
+    {
+      "id": "prompt_0495",
+      "text": "\"The central issue in this debate is the belief in the existence of a Supreme Being.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0496",
+      "text": "The weather outside doesn't always call for a jacket, sometimes a vest will do the job.",
+      "source": "c4",
+      "word_count": 16
+    },
+    {
+      "id": "prompt_0497",
+      "text": "As part of Living in Thailand, the Rice Field Project follows our journey of buying land, preparing it for building our house and finally building our house.",
+      "source": "c4",
+      "word_count": 27
+    },
+    {
+      "id": "prompt_0498",
+      "text": "This Tuesday, October 9th, we will taste through the line of Bayou Rum from Louisiana, distilled from locally grown sugarcane and molasses.",
+      "source": "c4",
+      "word_count": 22
+    },
+    {
+      "id": "prompt_0499",
+      "text": "The Christmas Market is guaranteed to set the Christmas mood for shoppers and vendors alike.",
+      "source": "c4",
+      "word_count": 15
+    }
+  ]
+}
